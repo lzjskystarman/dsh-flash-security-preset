@@ -1,0 +1,8 @@
+# Normalize text files for consistent diffs across platforms.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary

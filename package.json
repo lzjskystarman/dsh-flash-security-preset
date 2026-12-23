@@ -1,0 +1,63 @@
+{
+  "name": "dsh-flash-security-preset",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Development and authorized security-testing agent preset tuned for DeepSeek V4.1 Flash 1214, inheriting the Claude preset's behavioral prompts, scoped tool descriptions, structured planning, and nine-section compaction.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "agent-preset",
+    "security-engineering"
+  ],
+  "author": "lzjskystarman",
+  "license": "MIT",
+  "homepage": "https://github.com/lzjskystarman/dsh-flash-security-preset#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lzjskystarman/dsh-flash-security-preset.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lzjskystarman/dsh-flash-security-preset/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./compaction": "./compaction.js",
+    "./prompt-text": "./prompt-text.js",
+    "./tool-descriptions": "./tool-descriptions.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "prompt-text.js",
+    "tool-descriptions.js",
+    "compaction.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh-CN.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "THIRD_PARTY_NOTICES.md",
+    "LICENSE",
+    "tests/*.test.mjs"
+  ],
+  "scripts": {
+    "test": "node --test tests/preset.test.mjs"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2",
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

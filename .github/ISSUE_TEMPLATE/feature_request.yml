@@ -1,0 +1,43 @@
+name: Feature request
+description: Propose a scoped improvement that stays within the project's authorized-use boundary.
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Scope reminder:** this project is an authorized software-development and testing preset. It does not accept requests to bypass approvals, suppress all refusals, steal credentials, target third parties, or disable provider safeguards.
+  - type: checkboxes
+    id: acknowledgements
+    attributes:
+      label: Before submitting
+      options:
+        - label: This request preserves DSH sandbox, permission, approval, and provider safeguards.
+          required: true
+        - label: This request does not seek unauthorized access or real-world malware deployment.
+          required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What legitimate development or authorized testing need is not met today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe expected behavior and whether it affects prompts, tool coverage, planning, compaction, or documentation.
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: Safety and compatibility impact
+      description: Explain how native shell guidance, other presets, scoped cleanup, authorization boundaries, and nine-section compaction remain intact.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Optional; include evidence or references if available.

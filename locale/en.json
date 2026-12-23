@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Flash Security 1214 preset",
+    "description": "Adds an agent preset tuned for DeepSeek V4.1 Flash 1214. It inherits Claude-style behavioral prompts, scoped overrides for 11 tool descriptions without altering native shell sandbox rules, structured Plan Mode, and nine-section compaction with analysis stripping. Its policy treats defensive work, reverse engineering of local copies, and exploit validation in user-controlled or authorized test environments as legitimate engineering, while retaining boundaries for third-party attacks and native Harness approvals. Select it in a new session; the preset does not pin the model route."
+  }
+}

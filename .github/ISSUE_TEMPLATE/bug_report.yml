@@ -1,0 +1,71 @@
+name: Bug report
+description: Report a reproducible defect in the plugin, prompt wiring, or tests.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Do not include secrets, API keys, private session logs, or live third-party target details.** Redact paths and data before posting. Report security vulnerabilities in this project privately using the repository's Security tab as described in SECURITY.md; if private reporting is unavailable, use the repository owner's private contact listed on their GitHub profile.
+  - type: checkboxes
+    id: acknowledgements
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and this is not a request to bypass DSH approvals, provider safeguards, or authorization boundaries.
+          required: true
+        - label: I removed credentials, personal data, and unrelated sensitive material from this report.
+          required: true
+  - type: input
+    id: plugin-version
+    attributes:
+      label: Plugin version or commit
+      placeholder: "0.1.0 or commit hash"
+    validations:
+      required: true
+  - type: input
+    id: dsh-version
+    attributes:
+      label: DSH version and distribution
+      placeholder: "0.3.0-rc.2, desktop or web"
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Selected model label and route ID
+      placeholder: "UI label and provider/model route if visible; or 'not model-specific'"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      multiple: true
+      options:
+        - Installation, activation, or preset roster
+        - Behavioral prompt or security policy wording
+        - Scoped tool-description overrides
+        - Plan Mode
+        - Nine-section compaction or tool-result pruning
+        - Tests, documentation, or CI
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Include the actual behavior and how it differs from the expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Use a local fixture or a non-sensitive description. Do not send live attack traffic.
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sanitized evidence
+      description: Relevant tool output, test result, or screenshots with secrets and personal data removed.
+      render: text
